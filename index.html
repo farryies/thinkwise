@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Use AI wisely — a study guide</title>
+<meta name="claude:search" content="An interactive study guide for students on using AI responsibly: benefits and risks, eight study tips, better prompts, a self-check list and a five-question quiz. Bold zine-style layout with sticker shapes, hard shadows and a scrolling marquee. Also known as an AI literacy or AI study tips site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f1eee4;--ink:#141414;--card:#fffdf6;--lime:#d6ff3d;--red:#ff5b36;--mute:#5c5a52;--sh:5px 5px 0 var(--ink);
+--f:"Bricolage Grotesque",system-ui,sans-serif;--m:"DM Mono",ui-monospace,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121211;--ink:#f1eee4;--card:#1c1c1a;--mute:#a9a698}}
+:root[data-theme="dark"]{--paper:#121211;--ink:#f1eee4;--card:#1c1c1a;--mute:#a9a698}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 1.05rem/1.55 var(--f);overflow-x:hidden}
+a{color:inherit}
+.w{width:min(1100px,calc(100% - 36px));margin:auto}
+.mono{font-family:var(--m);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:9;background:var(--paper);border-bottom:2px solid var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+.logo{font-weight:800;font-size:1.25rem;text-decoration:none;letter-spacing:-.03em}
+.logo b{background:var(--lime);color:#141414;padding:0 7px;border:2px solid var(--ink);border-radius:8px;margin-right:6px;display:inline-block;transform:rotate(-6deg)}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav a{text-decoration:none;padding:5px 11px;border-radius:99px;border:2px solid transparent;white-space:nowrap}
+nav a:hover{border-color:var(--ink);background:var(--lime);color:#141414}
+.hero{padding:64px 0 54px;position:relative}
+.hero h1{font-size:clamp(3.4rem,13vw,10.5rem);line-height:.84;letter-spacing:-.065em;margin:18px 0 28px;font-weight:800}
+.hero h1 em{font-style:normal;background:var(--lime);color:#141414;padding:0 .12em;border:3px solid var(--ink);border-radius:.18em;display:inline-block;transform:rotate(-2.5deg);box-shadow:var(--sh)}
+.hero h1 span{display:block;-webkit-text-stroke:2px var(--ink);color:transparent}
+.hero p{max-width:480px;font-size:1.2rem;margin:0 0 26px}
+.sticker{position:absolute;right:2%;top:70px;width:150px;height:150px;border-radius:50%;background:var(--red);color:#141414;border:3px solid var(--ink);display:grid;place-items:center;text-align:center;font-weight:800;line-height:1.05;transform:rotate(12deg);box-shadow:var(--sh);animation:wob 5s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-6deg) scale(1.05)}}
+.btn{display:inline-block;font:800 1rem var(--f);padding:13px 22px;border:2px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);text-decoration:none;box-shadow:4px 4px 0 var(--red);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--red)}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:4px 4px 0 var(--ink);margin-left:8px}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.marq{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap;border-block:2px solid var(--ink);transform:rotate(-1deg);margin:10px -10px}
+.marq div{display:inline-block;padding:13px 0;animation:mq 28s linear infinite;font-weight:800;font-size:1.3rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:78px 0}
+.k{display:inline-block;background:var(--ink);color:var(--paper);padding:3px 11px;border-radius:99px;margin-bottom:14px}
+h2{font-size:clamp(2.2rem,6vw,4.4rem);line-height:.95;letter-spacing:-.05em;margin:0 0 16px;max-width:15ch;font-weight:800}
+.lead{max-width:600px;color:var(--mute);margin:0 0 36px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.c{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:24px;box-shadow:var(--sh);transition:transform .2s}
+.c:nth-child(odd){transform:rotate(-1deg)}.c:nth-child(even){transform:rotate(1deg)}
+.c:hover{transform:rotate(0) translateY(-5px)}
+.c h3{margin:6px 0 6px;font-size:1.3rem;letter-spacing:-.02em}.c p{margin:0;color:var(--mute);font-size:.97rem}
+.big{font-size:2.4rem;line-height:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pn{border:2px solid var(--ink);border-radius:24px;padding:28px;box-shadow:var(--sh);color:#141414}
+.pn.y{background:var(--lime)}.pn.r{background:var(--red)}
+.pn h3{font-size:1.7rem;margin:0 0 12px;letter-spacing:-.03em}
+.pn ul{margin:0;padding:0;list-style:none}.pn li{padding:8px 0;border-top:2px dashed #14141466}.pn li:before{content:"→ "}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;counter-reset:t}
+.tip{display:flex;gap:18px;padding:22px 0;border-top:2px solid var(--ink)}
+.tip:before{counter-increment:t;content:counter(t,decimal-leading-zero);font-size:3rem;font-weight:800;line-height:.9;letter-spacing:-.06em;-webkit-text-stroke:2px var(--ink);color:transparent;transition:.2s}
+.tip:hover:before{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.tip h3{margin:0 0 4px;font-size:1.25rem}.tip p{margin:0;color:var(--mute);font-size:.97rem}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .k{background:var(--lime);color:#141414}.dark .lead{color:#b9b6a8}
+.pr{border:2px solid var(--paper);border-radius:22px;padding:26px;font-size:1.35rem;line-height:1.25}
+.pr .mono{display:block;margin-bottom:12px}.pr small{display:block;margin-top:14px;font-size:.92rem;color:#b9b6a8;font-weight:500}
+.pr.b .mono{color:var(--red)}.pr.g{background:var(--lime);color:#141414;border-color:var(--lime)}.pr.g small{color:#3a3a2a}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ck label{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:16px;cursor:pointer;transition:.15s}
+.ck label:has(input:checked){background:var(--lime);color:#141414;box-shadow:var(--sh);transform:translate(-2px,-2px)}
+.ck input{appearance:none;flex:0 0 24px;height:24px;border:2px solid currentColor;border-radius:7px;margin:2px 0 0;display:grid;place-items:center;cursor:pointer}
+.ck input:checked:after{content:"✓";font-weight:800}
+.bar{height:16px;border:2px solid var(--ink);border-radius:99px;margin-top:22px;overflow:hidden;background:var(--card)}
+.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .3s}
+.rules{list-style:none;counter-reset:r;padding:0;margin:0}
+.rules li{counter-increment:r;font-size:clamp(1.4rem,3.4vw,2.3rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;padding:18px 0;border-top:2px solid var(--paper);display:flex;gap:20px}
+.rules li:before{content:counter(r);color:var(--lime);font-family:var(--m);font-size:1rem;padding-top:.7em}
+.qz{background:var(--card);border:2px solid var(--ink);border-radius:26px;padding:30px;box-shadow:8px 8px 0 var(--ink)}
+.qz h3{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.03em;margin:16px 0 20px;line-height:1.15}
+.an{display:grid;gap:10px}
+.an button{font:500 1rem var(--f);text-align:left;padding:14px 16px;border:2px solid var(--ink);border-radius:14px;background:transparent;color:var(--ink);cursor:pointer;transition:.15s}
+.an button:hover:not(:disabled){background:var(--lime);color:#141414;transform:translateX(6px)}
+.an .ok{background:var(--lime);color:#141414}.an .no{background:var(--red);color:#141414}
+.fb{min-height:52px;margin:16px 0;color:var(--mute)}
+.qb{display:flex;justify-content:space-between;align-items:center;gap:12px}
+footer{border-top:2px solid var(--ink);padding:26px 0 36px;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:820px){.g3,.two,.tips,.ck{grid-template-columns:1fr}.sticker{position:static;margin:0 0 20px;width:110px;height:110px;font-size:.85rem}.btn.alt{margin:12px 0 0}.nav{height:auto;padding:10px 0;flex-direction:column;align-items:flex-start;gap:6px}nav{width:100%}}
+@media print{.marq,.sticker{display:none}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="logo" href="#top"><b>AI</b>study guide</a>
+<nav><a href="#about">What</a><a href="#risks">Risks</a><a href="#tips">Tips</a><a href="#prompts">Prompts</a><a href="#check">Checklist</a><a href="#quiz">Quiz</a></nav>
+</div></header>
+
+<main id="top">
+<div class="w hero">
+<div class="sticker">100%<br>your<br>own brain</div>
+<span class="mono k">a guide for students</span>
+<h1>Use AI <em>wisely.</em><span>Learn better.</span></h1>
+<p>AI can be an incredible study partner — if you use it to understand things, not to dodge them. Here’s how.</p>
+<a class="btn" href="#tips">Read the guide ↓</a><a class="btn alt" href="#quiz">Take the quiz</a>
+</div>
+<div class="marq" aria-hidden="true"><div>THINK FIRST ✦ ASK BETTER ✦ CHECK THE FACTS ✦ LEARN MORE ✦ THINK FIRST ✦ ASK BETTER ✦ CHECK THE FACTS ✦ LEARN MORE ✦ THINK FIRST ✦ ASK BETTER ✦ CHECK THE FACTS ✦ LEARN MORE ✦ THINK FIRST ✦ ASK BETTER ✦ CHECK THE FACTS ✦ LEARN MORE ✦ </div></div>
+
+<section id="about"><div class="w">
+<span class="mono k">01 / understanding AI</span>
+<h2>What even is generative AI?</h2>
+<p class="lead">A type of AI that creates new stuff — text, images, code. Students use it for explanations, summaries, examples and ideas.</p>
+<div class="g3">
+<article class="c"><div class="big">📚</div><h3>Learn a hard topic</h3><p>Ask for a simpler explanation or have it broken into smaller steps.</p></article>
+<article class="c"><div class="big">🧩</div><h3>Explore examples</h3><p>Request examples and practice questions to really get a new concept.</p></article>
+<article class="c"><div class="big">🔎</div><h3>Review your work</h3><p>Let it spot possible mistakes — then check them yourself.</p></article>
+</div></div></section>
+
+<section id="risks"><div class="w">
+<span class="mono k">02 / think critically</span>
+<h2>Benefits. And risks.</h2>
+<p class="lead">It all depends on how you use it. AI supports your learning — it doesn’t replace your thinking.</p>
+<div class="two">
+<div class="pn y"><h3>Why it’s useful</h3><ul><li>Explaining difficult topics</li><li>Giving examples and ideas</li><li>Checking work for errors</li><li>Saving time on routine tasks</li></ul></div>
+<div class="pn r"><h3>Be careful about</h3><ul><li>Copying without understanding</li><li>Depending on AI too much</li><li>Wrong or misleading info</li><li>Less independent thinking</li><li>Academic dishonesty</li></ul></div>
+</div></div></section>
+
+<section id="tips"><div class="w">
+<span class="mono k">03 / your study routine</span>
+<h2>8 ways to use AI wisely</h2>
+<p class="lead">Small changes in how you ask make AI a much better learning assistant.</p>
+<div class="tips">
+<article class="tip"><div><h3>Try it yourself first</h3><p>Spend 5–10 minutes on the task before asking for help.</p></div></article>
+<article class="tip"><div><h3>Be specific</h3><p>Say what you already know and what exactly you don’t get.</p></div></article>
+<article class="tip"><div><h3>Ask for an explanation</h3><p>Request step-by-step reasoning, not a ready-made answer.</p></div></article>
+<article class="tip"><div><h3>Practise on your own</h3><p>Ask for an example, then solve a similar task without help.</p></div></article>
+<article class="tip"><div><h3>Ask “Why?” and “How?”</h3><p>Go deeper into the reasoning behind an answer.</p></div></article>
+<article class="tip"><div><h3>Check the facts</h3><p>Verify important info in books or trusted websites.</p></div></article>
+<article class="tip"><div><h3>Use your own words</h3><p>Rewrite it. If you can’t explain it, learn the idea first.</p></div></article>
+<article class="tip"><div><h3>Ask for feedback</h3><p>Share your solution and ask where it could go wrong.</p></div></article>
+</div></div></section>
+
+<section class="dark" id="prompts"><div class="w">
+<span class="mono k">04 / prompt better</span>
+<h2>Don’t ask AI to do the work.</h2>
+<p class="lead">Ask it to help you learn. Compare these two prompts — the second keeps you in the driver’s seat.</p>
+<div class="two">
+<div class="pr b"><span class="mono">✕ less helpful</span>“Write my entire essay about climate change.”<small>This hands the whole task over instead of helping you understand it.</small></div>
+<div class="pr g"><span class="mono">✓ better</span>“Explain the main causes of climate change and suggest ideas I can develop in my own essay.”<small>You get information and ideas; the thinking and writing stay with you.</small></div>
+</div></div></section>
+
+<section id="check"><div class="w">
+<span class="mono k">05 / before you submit</span>
+<h2>Your AI usage checklist</h2>
+<p class="lead">Before using an AI-generated answer in your work, tick all six.</p>
+<div class="ck">
+<label><input type="checkbox">I understand the answer and can explain it in my own words.</label>
+<label><input type="checkbox">I checked important facts using reliable sources.</label>
+<label><input type="checkbox">I edited the text and added my own thinking.</label>
+<label><input type="checkbox">I followed my teacher’s or university’s rules.</label>
+<label><input type="checkbox">I did not share private or confidential information.</label>
+<label><input type="checkbox">I used AI to support my work, not replace it.</label>
+</div>
+<div class="bar"><i id="cf"></i></div>
+<p class="mono" id="cs" aria-live="polite">0 of 6 done</p>
+</div></section>
+
+<section class="dark" id="rules"><div class="w">
+<span class="mono k">06 / remember</span>
+<h2>The golden rules</h2>
+<ol class="rules">
+<li>Never submit AI text without editing and understanding it.</li>
+<li>Use AI like a personal tutor, not a cheat sheet.</li>
+<li>If AI is banned for a task, don’t use it.</li>
+<li>Always check important facts and information.</li>
+<li>Take breaks: try one task a day without it.</li>
+</ol></div></section>
+
+<section id="quiz"><div class="w">
+<span class="mono k">07 / check your knowledge</span>
+<h2>Are you an AI-smart student?</h2>
+<p class="lead">Five quick questions on the basics of responsible AI use.</p>
+<div class="qz">
+<div class="mono" id="qc">Question 1 of 5</div>
+<div class="bar"><i id="qp"></i></div>
+<h3 id="q"></h3>
+<div class="an" id="an"></div>
+<div class="fb" id="fb" aria-live="polite"></div>
+<div class="qb"><span class="mono" id="sc"></span><button class="btn" id="nx" disabled>Next →</button></div>
+</div></div></section>
+</main>
+
+<footer><div class="w"><span>© AI Study Guide · a student project</span><span>Use AI as a learning tool — not a replacement for learning.</span></div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const boxes=[...document.querySelectorAll('.ck input')];
+boxes.forEach(b=>b.addEventListener('change',()=>{
+  const d=boxes.filter(x=>x.checked).length;
+  $('cf').style.width=d/boxes.length*100+'%';
+  $('cs').textContent=d+' of '+boxes.length+' done'+(d===boxes.length?' — nice work ✦':'');
+}));
+const Q=[
+{q:"What’s a good first step when you get a difficult study task?",a:["Ask AI to complete it immediately","Try it yourself for a few minutes","Copy an answer from the internet"],c:1,e:"Trying first shows you what you understand and what you still need help with."},
+{q:"Which prompt is better for learning?",a:["“Give me the final answer.”","“Do my homework for me.”","“Explain the idea step by step and give me an example.”"],c:2,e:"An explanation plus an example helps you understand instead of just copying."},
+{q:"What should you do with important facts from an AI answer?",a:["Check them in reliable sources","Assume they’re always correct","Submit them without reading"],c:0,e:"AI can make mistakes, so important information needs checking."},
+{q:"Why rewrite an answer in your own words?",a:["To make it longer","To check you really understand it","Because AI can’t write sentences"],c:1,e:"Explaining an idea in your own words is a great test of understanding."},
+{q:"What’s the best way to think about AI when studying?",a:["A replacement for teachers and students","A tool that supports your learning","A source that’s always right"],c:1,e:"AI can support your work, but your own thinking and judgement stay essential."}];
+let i=0,score=0,done=false,fin=false;
+function show(){
+  const t=Q[i];done=false;
+  $('qc').textContent='Question '+(i+1)+' of '+Q.length;
+  $('qp').style.width=i/Q.length*100+'%';
+  $('q').textContent=t.q;$('an').innerHTML='';$('fb').textContent='';$('nx').disabled=true;
+  $('nx').textContent=i===Q.length-1?'See result →':'Next →';
+  t.a.forEach((x,n)=>{const b=document.createElement('button');b.textContent=String.fromCharCode(65+n)+') '+x;b.onclick=()=>pick(n);$('an').appendChild(b)});
+}
+function pick(n){
+  if(done)return;done=true;const t=Q[i];
+  [...$('an').children].forEach((b,k)=>{b.disabled=true;if(k===t.c)b.className='ok';else if(k===n)b.className='no'});
+  if(n===t.c)score++;
+  $('fb').textContent=(n===t.c?'Correct! ':'Not quite. ')+t.e;
+  $('sc').textContent='Score: '+score;$('nx').disabled=false;
+}
+$('nx').onclick=()=>{
+  if(fin){i=0;score=0;fin=false;$('sc').textContent='';show();return}
+  if(i<Q.length-1){i++;show();return}
+  fin=true;$('qc').textContent='Your result';$('qp').style.width='100%';
+  $('q').textContent='You got '+score+' out of '+Q.length+'!';$('an').innerHTML='';
+  $('fb').textContent=score===5?'Perfect. You know how to use AI thoughtfully.':score>=3?'Good job! Review the tips and keep practising.':'Keep learning! Read through the guide and try again.';
+  $('nx').textContent='Try again';$('nx').disabled=false;
+};
+show();
+</script>
+</body>
+</html>
